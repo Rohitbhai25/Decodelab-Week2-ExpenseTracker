@@ -1,1 +1,3 @@
-# Decodelab-Week2-ExpenseTracker
+# Decodelab Week 2 - Expense Tracker
+
+Author: Ayush Singh
